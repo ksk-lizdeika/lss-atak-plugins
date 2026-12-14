@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lss_bg">#FF1E2124</color>
+    <color name="lss_card">#FF2C3035</color>
+    <color name="lss_card_pressed">#FF3D5A73</color>
+    <color name="lss_card_border">#FF4A5058</color>
+    <color name="lss_accent">#FF4FC3F7</color>
+    <color name="lss_text">#FFFFFFFF</color>
+    <color name="lss_text_dim">#FFB0B6BC</color>
+</resources>

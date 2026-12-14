@@ -1,0 +1,13 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+*.apk
+
+# screen recordings (private, large)
+doc/temp/*.mp4
+
+# ATAK SDK + self-built dev ATAK (large, signing keystore): local only
+devtools/

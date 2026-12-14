@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- all cards share one fixed size (FR-2.2); >= 64dp high -->
+    <dimen name="lss_card_height">72dp</dimen>
+    <dimen name="lss_card_gap">3dp</dimen>
+    <dimen name="lss_card_padding">3dp</dimen>
+    <dimen name="lss_panel_padding">8dp</dimen>
+    <dimen name="lss_card_icon">32dp</dimen>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar" />
+
+    <!-- Applied to the plugin Context in LssMapComponent.onCreate() -->
+    <style name="ATAKPluginTheme" parent="android:Theme.Material">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+</resources>
